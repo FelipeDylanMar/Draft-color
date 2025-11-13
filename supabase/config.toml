@@ -1,0 +1,4 @@
+project_id = "scxalgajnbtzvdodaqbd"
+
+[functions.generate-image]
+verify_jwt = false
